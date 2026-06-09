@@ -1,0 +1,30 @@
+{
+  "font_family": "Georgia, 'Times New Roman', serif",
+  "mono_family": "'Cascadia Code', 'Fira Code', 'Courier New', monospace",
+
+  "body_font_size": 13.0,
+  "title_font_size": 26.0,
+  "h2_font_size": 20.0,
+  "h3_font_size": 15.5,
+  "line_height": 1.85,
+  "code_font_size": 11.0,
+
+  "body_color": "#1a1a1a",
+  "title_color": "#0f172a",
+  "h2_color": "#1e3a5f",
+  "h3_color": "#2d5a8e",
+  "theme_color": "#2563eb",
+  "background_color": "#faf9f7",
+
+  "code_block_bg": "#f1f5f9",
+  "code_block_fg": "#1e293b",
+  "code_block_border": "#64748b",
+  "inline_code_bg": "#e2e8f0",
+  "inline_code_fg": "#1e293b",
+
+  "page_size": "A4",
+  "margin_top": "20mm",
+  "margin_bottom": "20mm",
+  "margin_left": "14mm",
+  "margin_right": "14mm"
+}
