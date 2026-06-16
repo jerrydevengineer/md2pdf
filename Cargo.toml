@@ -26,3 +26,6 @@ headless_chrome = "1.0"
 
 # PDF text extraction with per-object font sizes
 pdfium-render = "0.8"
+
+# PDF merging (binary page-level manipulation)
+lopdf = "0.34"

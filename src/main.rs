@@ -1,6 +1,7 @@
 mod build_html;
 mod md_to_pdf;
 mod merge_md_to_pdf;
+mod merge_pdf;
 mod options;
 mod pdf_to_md;
 
@@ -60,6 +61,17 @@ enum Command {
         config: Option<PathBuf>,
     },
 
+    /// Merge multiple existing PDF files into one
+    MergePdf {
+        /// Input PDF files (merged in the order given)
+        #[arg(num_args(1..), required = true)]
+        inputs: Vec<PathBuf>,
+
+        /// Output PDF file
+        #[arg(short, long, value_name = "FILE")]
+        output: PathBuf,
+    },
+
     /// Convert a PDF file to Markdown (layout-aware heading detection)
     Pdf2md {
         /// Input PDF file
@@ -90,6 +102,10 @@ fn main() -> Result<()> {
             let raw_opts = load_opts(config.as_deref())?;
             let opts = ResolvedOptions::from(raw_opts);
             merge_md_to_pdf::merge_md_to_pdf(&inputs, &output, &opts)?;
+        }
+
+        Command::MergePdf { inputs, output } => {
+            merge_pdf::merge_pdf(&inputs, &output)?;
         }
 
         Command::Pdf2md { input, output, config } => {
